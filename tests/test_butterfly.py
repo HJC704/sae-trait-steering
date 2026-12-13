@@ -9,12 +9,6 @@ from analysis import butterfly
 
 
 class ButterflyTests(unittest.TestCase):
-    def test_screen(self):
-        bins = butterfly.discovery()
-        self.assertEqual(sum(r["n_features"] for r in bins), 95)
-        self.assertEqual([sum(r["n_features"] for r in bins if r["max_same_direction"] >= n)
-                          for n in (2, 3, 4)], [73, 18, 3])
-
     def test_preservation_requires_a_clear_source(self):
         source = dict(band_a="0", band_b="1", blue_a="1", blue_b="2")
         edit = dict(arm="f15574", band_a="2", band_b="2", blue_a="2", blue_b="2")
@@ -26,6 +20,15 @@ class ButterflyTests(unittest.TestCase):
         self.assertEqual(result["band_hit"], 1)
         self.assertEqual(result["joint_unreadable"], 1)
         self.assertEqual(result["joint_disagree"], 0)
+
+
+@unittest.skipUnless(butterfly.DATA.is_dir(), "Requires archived butterfly observations")
+class ArchivedButterflyTests(unittest.TestCase):
+    def test_screen(self):
+        bins = butterfly.discovery()
+        self.assertEqual(sum(r["n_features"] for r in bins), 95)
+        self.assertEqual([sum(r["n_features"] for r in bins if r["max_same_direction"] >= n)
+                          for n in (2, 3, 4)], [73, 18, 3])
 
     def test_formal_pairs(self):
         pairs, summary = butterfly.paired_wings()

@@ -15,6 +15,9 @@ class BirdAnalysisTest(unittest.TestCase):
         np.testing.assert_allclose(birds.resolve(curve), [[.5, .6, .2 / 1.5]])
         self.assertTrue(np.isnan(birds.resolve(curve[:, [0, 2]])).all())
 
+
+@unittest.skipUnless(birds.DATA.is_dir(), "Requires archived bird observations")
+class ArchivedBirdTests(unittest.TestCase):
     def test_seed_eligibility_and_reuse(self):
         curves, seeds = birds.measurements()
         self.assertEqual(len(set().union(*seeds.values())), 133)

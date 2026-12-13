@@ -16,6 +16,6 @@ The course investigation explored SAE feature discovery, controlled changes to s
 
 ## AI assistance and measurement
 
-AI tools helped with research planning, coding, analysis checks, drafting and editing the English blog, and preparing the figures and repository. The experimental data are from the archived study runs. No new model-generated cases or human annotations were added for this report.
+AI tools helped with research planning, coding, analysis checks, drafting and editing the English blog, and preparing the figures and repository. The experimental data are from the archived study runs. No new model-generated cases or human annotations were added to this archive.
 
-The automatic scorers are also part of the measurement method. Two blinded visual-model readers graded butterfly parts in the focal trial. [Qwen3-VL-8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) judged the bird traits. A separate pilot panel did not clear its validation threshold. The [butterfly](results/butterfly/README.md) and [bird](results/birds/README.md) notes document uncertainty, missing grades and the limits of the comparisons.
+The automatic scorers are also part of the measurement method. Two blinded visual-model readers graded butterfly parts in the focal trial. [Qwen3-VL-8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) judged the bird traits. A separate pilot panel did not clear its validation threshold.

@@ -1,4 +1,4 @@
-"""One-command, offline reproduction of the tables and figures in the report."""
+"""Rebuild the project tables and figures from the archived observations."""
 import argparse
 import csv
 import hashlib
@@ -16,6 +16,11 @@ for name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
 from analysis import birds, butterfly
 from src.steering import demo
 
+RESTORE_INPUTS = (
+    "To recover the optional inputs, run this command from the root of a full Git clone: "
+    "git restore --source=a3b9b52101f8870660ccc875df43d88ccd80b3ea --worktree -- results"
+)
+
 
 def check_inputs():
     manifest = json.loads((ROOT / "results/manifest.json").read_text(encoding="utf-8"))
@@ -30,10 +35,12 @@ def check_inputs():
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, epilog=RESTORE_INPUTS)
     parser.add_argument("--tables-only", action="store_true", help="Skip figure rendering")
     parser.add_argument("--out", type=Path, default=ROOT, help="Parent folder of figures/ and tables/")
     args = parser.parse_args()
+    if not (ROOT / "results").is_dir():
+        parser.error(RESTORE_INPUTS)
     check_inputs()
     print("Verified the input tables, example renders and conditioning vector", demo()[:12])
     tables = args.out / "tables"
