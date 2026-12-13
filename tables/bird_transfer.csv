@@ -1,0 +1,25 @@
+pair,direction,traits,method,acq,ret,J,max_acq
+125615-28235,Turdus migratorius → T. merula,legs black / breast orange,sparse,0.69921875,0.47265625,0.365234375,0.75
+125615-28235,Turdus migratorius → T. merula,legs black / breast orange,dense,0.6270161290322581,0.7661290322580645,0.5544354838709677,
+126203-43334,Leiothlypis ruficapilla → Vermivora chrysoptera,throat black / belly yellow,sparse,0.04296875,0.365234375,0.0,0.375
+126203-43334,Leiothlypis ruficapilla → Vermivora chrysoptera,throat black / belly yellow,dense,0.15826612903225806,0.7711693548387097,0.15826612903225806,
+141462-43334,Protonotaria citrea → V. chrysoptera,throat black / belly yellow,sparse,0.04296875,0.5703125,0.03125,0.21875
+141462-43334,Protonotaria citrea → V. chrysoptera,throat black / belly yellow,dense,0.3245967741935484,0.84375,0.280241935483871,
+143289-51106,Piranga rubra → Passerina caerulea,breast blue / forehead red,sparse,0.048828125,0.025390625,0.0,0.21875
+43334-126203,V. chrysoptera → L. ruficapilla,belly yellow / throat black,sparse,0.59765625,0.818359375,0.53515625,0.75
+43334-126203,V. chrysoptera → L. ruficapilla,belly yellow / throat black,dense,0.686491935483871,0.84375,0.6189516129032258,
+43334-141462,V. chrysoptera → P. citrea,belly yellow / throat black,sparse,0.390625,0.82421875,0.353515625,0.8125
+43334-141462,V. chrysoptera → P. citrea,belly yellow / throat black,dense,0.7308467741935484,0.84375,0.6633064516129032,
+160663-51106,Piranga olivacea → Passerina caerulea,throat blue / forehead red,sparse,0.32421875,0.0,0.0,0.5625
+117900-150940,Setophaga petechia → S. cerulea,belly white / throat yellow,sparse,0.01171875,0.427734375,0.0,0.125
+117900-150940,Setophaga petechia → S. cerulea,belly white / throat yellow,dense,0.16330645161290325,0.7348790322580645,0.14516129032258066,
+144288-150940,S. magnolia → S. cerulea,belly white / throat yellow,sparse,0.068359375,0.33984375,0.005859375,0.25
+144288-150940,S. magnolia → S. cerulea,belly white / throat yellow,dense,0.37197580645161293,0.7006048387096774,0.27318548387096775,
+150180-62882,S. occidentalis → S. castanea,breast orange / forehead yellow,sparse,0.0,0.818359375,0.0,0.0
+150940-117900,S. cerulea → S. petechia,throat yellow / belly white,sparse,0.662109375,0.212890625,0.150390625,0.6875
+150940-117900,S. cerulea → S. petechia,throat yellow / belly white,dense,0.7338709677419355,0.3125,0.26814516129032256,
+117900-62882,S. petechia → S. castanea,breast orange / forehead yellow,sparse,0.04296875,0.439453125,0.04296875,0.09375
+62882-150180,S. castanea → S. occidentalis,forehead yellow / breast orange,sparse,0.14453125,0.9140625,0.14453125,0.15625
+62882-150180,S. castanea → S. occidentalis,forehead yellow / breast orange,dense,0.37701612903225806,0.5554435483870968,0.19254032258064516,
+62882-117900,S. castanea → S. petechia,forehead yellow / breast orange,sparse,0.248046875,0.59765625,0.17578125,0.5
+62882-117900,S. castanea → S. petechia,forehead yellow / breast orange,dense,0.37701612903225806,0.5554435483870968,0.19254032258064516,

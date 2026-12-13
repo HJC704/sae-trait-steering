@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "inputs": "Model readings, paired seed settings, exposure counts and a single conditioning edit.",
+  "image_index": "results/examples/index.csv",
+  "upstream_revisions": {
+    "TaxaAdapter": "1f8f64a53b2d5ac88aaa1e98ea0ed12e35b4a506",
+    "saev": "9715c45ffc5aa822bfdac9610b62664503ed1a71",
+    "bird_development_freeze": "f889318"
+  },
+  "studies": {
+    "butterfly": {
+      "model": "A-l1-1e-4-seed42",
+      "formal_seeds": [
+        862001,
+        862016
+      ],
+      "development_seeds": [
+        861001,
+        861008
+      ],
+      "screen_seeds": [
+        812401,
+        812404
+      ],
+      "double_edit_seeds": [
+        710001,
+        710032
+      ]
+    },
+    "birds": {
+      "batchtopk_training_k": 32,
+      "width": 4096,
+      "seed": 42,
+      "editing_k": 3,
+      "resamples": 10000,
+      "random_signs": 1000000,
+      "analysis_seed": 0
+    }
+  },
+  "sha256": {
+    "results/birds/choices.csv": "f3d298fc2abd2255ba155c6cf4f70552df8f7b4a4fb547c5d6ccb2ca27a91cc7",
+    "results/birds/seeds.csv": "a711789c315f020e80ba1a2fde2895bd72402eacb9c1fdd90e311643fb77d0b5",
+    "results/birds/transfer_counts.csv": "12456aa5d0f10c521695a20d42ddd868ecccaaa1bf014ef0d06d0563371bf5ad",
+    "results/butterfly/discovery_votes.csv": "020baf8da205f8773282beef7e4e5a4c4e686af664dba437c21eb5071d98347d",
+    "results/butterfly/features.csv": "d3aa66b79735e2e77c9e9a8236ca88fd33f483fe0bafb19039f8330c063d92db",
+    "results/butterfly/negative_probe.csv": "53b5b39ccae5415d7f9fdc4be10c8286994fc4921dc8953a78df38177b73ee38",
+    "results/butterfly/wing_grades.csv": "af9ac44a78ac37b76d8a52175456192952fcc3f3ac709604aecd9ba6a2bdb6d2",
+    "results/butterfly/wing_measurements.csv": "afd83b7f9530f7936267dff98dcb2bd87bead8fed67b1be7f58f6de371e41c9d",
+    "results/examples/index.csv": "0bacc1f62fc1b91c1ed8cd35606f513ef84c68005e06d197e00cd27bd0906627",
+    "src/f15574.npz": "1d7ff4477fa23b78e9963f68931c73939ac4f91adf382e1e3896ec767896e749"
+  }
+}
