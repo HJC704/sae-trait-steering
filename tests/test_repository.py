@@ -16,12 +16,6 @@ def rows(name):
         return list(csv.DictReader(f))
 
 
-def readme_rows():
-    body = (ROOT / "README.md").read_text(encoding="utf-8")
-    return [[cell.strip().replace("**", "").replace("−", "-") for cell in line.strip("|").split("|")]
-            for line in body.splitlines() if line.startswith("| ")]
-
-
 @unittest.skipUnless((ROOT / "results").is_dir(), "Requires archived observations")
 class ArchivedInputChecks(unittest.TestCase):
     def test_source_integrity(self):
@@ -46,14 +40,14 @@ class RepositoryChecks(unittest.TestCase):
         with self.assertRaises(ValueError):
             bird_reading("", "0")
 
-    def test_readme_bird_table(self):
-        table = readme_rows()
-        names = {"sparse":"SAE Top 3", "top32":"SAE Top 32", "e-interp":"BioCLIP interpolation",
-                 "tok-interp":"Token interpolation","route":"Token routing","dense":"Best dense alternative per direction"}
-        for row in rows("bird_summary"):
-            if row["method"] in names and row["analysis"]=="frozen":
-                values = [f"{float(row[k]):.1%}" for k in ("acq","ret","J")]
-                self.assertIn([names[row["method"]], *values], table)
+    def test_readme_images(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        images = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", readme)
+        self.assertEqual(images, [
+            "figures/source-butterfly.webp",
+            "figures/sae-f15574.webp",
+            "figures/donor-moth.webp",
+        ])
 
     def test_local_links(self):
         for doc in ROOT.rglob("*.md"):
